@@ -1,0 +1,9 @@
+export const publications = {"hud_json":{str:8192}};
+export const messagesIn = {"spectacle.say":{str:8192}};
+export const messagesOut = {};
+export const bridgeWire = {seq:{record:[["kind",'U8'],["name",'Str'],["payload",{seq:'U8'}]]}};
+export const actions = ["scene0", "scene1", "scene2", "scene3", "act", "secondary", "reset", "toggle_hud"];
+export const input = {record:[["at",'U64'],["player",'U8'],["kind",{variants:[[0, "Pressed", [["0",'Str']]],[1, "Released", [["0",'Str']]],[2, "Axis", [["0",'Str'],["1",{array:[2,'F32']}]]],[3, "Pointer", [["0",{record:[["position",{array:[2,'I32']}],["view_size",{array:[2,'U32']}],["view",'U32'],["phase",{variants:[[0, "Down", []],[1, "Move", []],[2, "Up", []],[3, "Cancel", []]]}],["ray",{option:{record:[["origin",{array:[3,'I32']}],["direction",{array:[3,'I32']}]]}}]]}]]],[4, "Arguments", [["0",{seq:'U8'}]]],[5, "Message", [["0",{record:[["topic",'Str'],["payload",{seq:'U8'}]]}]]],[6, "Content", [["resource",'U64'],["digest",'U64']]]]}]]};
+export const argumentsShape = {record:[["scene",'U8']]};
+export const tickRate = 60;
+export const seed = 1208n;
